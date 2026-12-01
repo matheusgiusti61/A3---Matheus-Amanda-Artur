@@ -51,5 +51,12 @@ public static Process doGerador(ProcessGenerator.Process g) {
 	int id = Integer.parseInt(g.id.replaceAll("\\D", ""));
 	return new Process(id, g.arrivalTime, g.executionTime, g.priority);
 }
+	private int tempoInicio = -1;   // -1 = ainda não começou
+private int tempoFim = -1;
+
+public int getTempoInicio() { return tempoInicio; }
+public void setTempoInicio(int t) { tempoInicio = t; }
+public int getTempoFim() { return tempoFim; }
+public void setTempoFim(int t) { tempoFim = t; }
 	
 }
