@@ -36,7 +36,18 @@ private int id;
 		quantumUsado = 0;
 		return p;
 	}
+	
+	public Process getAtual() {
+		return atual;
+	}
 
+	public int getId() {
+		return id;
+	}
+
+	public int getTempoOcupado() {
+		return tempoOcupado;
+	}
 
 }
 
