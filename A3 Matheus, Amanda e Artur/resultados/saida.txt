@@ -1,0 +1,916 @@
+################ DEMONSTRAÇÃO (40 ticks, perfil heavy) ################
+------------------------------------------------------------
+Relógio: t = 0
+Fila de admissão (0): (vazia)
+Fila de prontos  (0/10): (vazia)
+CPU1: P1(6) quantum 0/4
+CPU2: livre
+Finalizados (0): (nenhum)
+------------------------------------------------------------
+Relógio: t = 1
+Fila de admissão (0): (vazia)
+Fila de prontos  (0/10): (vazia)
+CPU1: P1(5) quantum 1/4
+CPU2: P2(6) quantum 0/4
+Finalizados (0): (nenhum)
+------------------------------------------------------------
+Relógio: t = 2
+Fila de admissão (0): (vazia)
+Fila de prontos  (0/10): (vazia)
+CPU1: P1(4) quantum 2/4
+CPU2: P2(5) quantum 1/4
+Finalizados (0): (nenhum)
+------------------------------------------------------------
+Relógio: t = 3
+Fila de admissão (0): (vazia)
+Fila de prontos  (1/10): P3(10) 
+CPU1: P1(3) quantum 3/4
+CPU2: P2(4) quantum 2/4
+Finalizados (0): (nenhum)
+   >> Quantum esgotado: P1 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 4
+Fila de admissão (0): (vazia)
+Fila de prontos  (2/10): P3(10) P1(2) 
+CPU1: P4(2) quantum 0/4
+CPU2: P2(3) quantum 3/4
+Finalizados (0): (nenhum)
+   >> Quantum esgotado: P2 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 5
+Fila de admissão (0): (vazia)
+Fila de prontos  (2/10): P3(10) P1(2) 
+CPU1: P4(1) quantum 1/4
+CPU2: P2(2) quantum 0/4
+Finalizados (0): (nenhum)
+   >> CPU1 finalizou P4
+------------------------------------------------------------
+Relógio: t = 6
+Fila de admissão (0): (vazia)
+Fila de prontos  (2/10): P3(10) P1(2) 
+CPU1: P5(9) quantum 0/4
+CPU2: P2(1) quantum 1/4
+Finalizados (1): P4 
+   >> CPU2 finalizou P2
+------------------------------------------------------------
+Relógio: t = 7
+Fila de admissão (0): (vazia)
+Fila de prontos  (2/10): P3(10) P1(2) 
+CPU1: P5(8) quantum 1/4
+CPU2: P6(5) quantum 0/4
+Finalizados (2): P4 P2 
+------------------------------------------------------------
+Relógio: t = 8
+Fila de admissão (0): (vazia)
+Fila de prontos  (3/10): P3(10) P1(2) P7(6) 
+CPU1: P5(7) quantum 2/4
+CPU2: P6(4) quantum 1/4
+Finalizados (2): P4 P2 
+------------------------------------------------------------
+Relógio: t = 9
+Fila de admissão (0): (vazia)
+Fila de prontos  (4/10): P3(10) P1(2) P7(6) P8(11) 
+CPU1: P5(6) quantum 3/4
+CPU2: P6(3) quantum 2/4
+Finalizados (2): P4 P2 
+   >> Quantum esgotado: P5 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 10
+Fila de admissão (0): (vazia)
+Fila de prontos  (4/10): P3(10) P1(2) P7(6) P8(11) 
+CPU1: P5(5) quantum 0/4
+CPU2: P6(2) quantum 3/4
+Finalizados (2): P4 P2 
+   >> Quantum esgotado: P6 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 11
+Fila de admissão (0): (vazia)
+Fila de prontos  (5/10): P3(10) P1(2) P7(6) P8(11) P9(7) 
+CPU1: P5(4) quantum 1/4
+CPU2: P6(1) quantum 0/4
+Finalizados (2): P4 P2 
+   >> CPU2 finalizou P6
+------------------------------------------------------------
+Relógio: t = 12
+Fila de admissão (0): (vazia)
+Fila de prontos  (4/10): P3(10) P1(2) P7(6) P8(11) 
+CPU1: P5(3) quantum 2/4
+CPU2: P9(7) quantum 0/4
+Finalizados (3): P4 P2 P6 
+------------------------------------------------------------
+Relógio: t = 13
+Fila de admissão (0): (vazia)
+Fila de prontos  (5/10): P3(10) P1(2) P7(6) P8(11) P10(3) 
+CPU1: P5(2) quantum 3/4
+CPU2: P9(6) quantum 1/4
+Finalizados (3): P4 P2 P6 
+   >> Quantum esgotado: P5 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 14
+Fila de admissão (0): (vazia)
+Fila de prontos  (5/10): P3(10) P1(2) P7(6) P8(11) P10(3) 
+CPU1: P5(1) quantum 0/4
+CPU2: P9(5) quantum 2/4
+Finalizados (3): P4 P2 P6 
+   >> CPU1 finalizou P5
+------------------------------------------------------------
+Relógio: t = 15
+Fila de admissão (0): (vazia)
+Fila de prontos  (5/10): P3(10) P1(2) P8(11) P10(3) P11(8) 
+CPU1: P7(6) quantum 0/4
+CPU2: P9(4) quantum 3/4
+Finalizados (4): P4 P2 P6 P5 
+   >> Quantum esgotado: P9 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 16
+Fila de admissão (0): (vazia)
+Fila de prontos  (6/10): P3(10) P1(2) P8(11) P10(3) P11(8) P12(10) 
+CPU1: P7(5) quantum 1/4
+CPU2: P9(3) quantum 0/4
+Finalizados (4): P4 P2 P6 P5 
+------------------------------------------------------------
+Relógio: t = 17
+Fila de admissão (0): (vazia)
+Fila de prontos  (6/10): P3(10) P1(2) P8(11) P10(3) P11(8) P12(10) 
+CPU1: P7(4) quantum 2/4
+CPU2: P9(2) quantum 1/4
+Finalizados (4): P4 P2 P6 P5 
+------------------------------------------------------------
+Relógio: t = 18
+Fila de admissão (0): (vazia)
+Fila de prontos  (7/10): P3(10) P1(2) P8(11) P10(3) P11(8) P12(10) P13(4) 
+CPU1: P7(3) quantum 3/4
+CPU2: P9(1) quantum 2/4
+Finalizados (4): P4 P2 P6 P5 
+   >> Quantum esgotado: P7 voltou para a fila de prontos
+   >> CPU2 finalizou P9
+------------------------------------------------------------
+Relógio: t = 19
+Fila de admissão (0): (vazia)
+Fila de prontos  (6/10): P3(10) P1(2) P8(11) P10(3) P11(8) P7(2) 
+CPU1: P13(4) quantum 0/4
+CPU2: P12(10) quantum 0/4
+Finalizados (5): P4 P2 P6 P5 P9 
+------------------------------------------------------------
+Relógio: t = 20
+Fila de admissão (0): (vazia)
+Fila de prontos  (7/10): P3(10) P1(2) P8(11) P10(3) P11(8) P7(2) P14(10) 
+CPU1: P13(3) quantum 1/4
+CPU2: P12(9) quantum 1/4
+Finalizados (5): P4 P2 P6 P5 P9 
+------------------------------------------------------------
+Relógio: t = 21
+Fila de admissão (0): (vazia)
+Fila de prontos  (7/10): P3(10) P1(2) P8(11) P10(3) P11(8) P7(2) P14(10) 
+CPU1: P13(2) quantum 2/4
+CPU2: P12(8) quantum 2/4
+Finalizados (5): P4 P2 P6 P5 P9 
+------------------------------------------------------------
+Relógio: t = 22
+Fila de admissão (0): (vazia)
+Fila de prontos  (8/10): P3(10) P1(2) P8(11) P10(3) P11(8) P7(2) P14(10) P15(6) 
+CPU1: P13(1) quantum 3/4
+CPU2: P12(7) quantum 3/4
+Finalizados (5): P4 P2 P6 P5 P9 
+   >> CPU1 finalizou P13
+   >> Quantum esgotado: P12 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 23
+Fila de admissão (0): (vazia)
+Fila de prontos  (8/10): P3(10) P1(2) P8(11) P10(3) P11(8) P7(2) P14(10) P16(9) 
+CPU1: P12(6) quantum 0/4
+CPU2: P15(6) quantum 0/4
+Finalizados (6): P4 P2 P6 P5 P9 P13 
+------------------------------------------------------------
+Relógio: t = 24
+Fila de admissão (1): P17(4) 
+Fila de prontos  (8/10): P3(10) P1(2) P8(11) P10(3) P11(8) P7(2) P14(10) P16(9) 
+CPU1: P12(5) quantum 1/4
+CPU2: P15(5) quantum 1/4
+Finalizados (6): P4 P2 P6 P5 P9 P13 
+------------------------------------------------------------
+Relógio: t = 25
+Fila de admissão (1): P17(4) 
+Fila de prontos  (8/10): P3(10) P1(2) P8(11) P10(3) P11(8) P7(2) P14(10) P16(9) 
+CPU1: P12(4) quantum 2/4
+CPU2: P15(4) quantum 2/4
+Finalizados (6): P4 P2 P6 P5 P9 P13 
+------------------------------------------------------------
+Relógio: t = 26
+Fila de admissão (2): P17(4) P18(10) 
+Fila de prontos  (8/10): P3(10) P1(2) P8(11) P10(3) P11(8) P7(2) P14(10) P16(9) 
+CPU1: P12(3) quantum 3/4
+CPU2: P15(3) quantum 3/4
+Finalizados (6): P4 P2 P6 P5 P9 P13 
+   >> Quantum esgotado: P12 voltou para a fila de prontos
+   >> Quantum esgotado: P15 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 27
+Fila de admissão (3): P17(4) P18(10) P19(10) 
+Fila de prontos  (8/10): P3(10) P1(2) P8(11) P10(3) P11(8) P7(2) P14(10) P16(9) 
+CPU1: P12(2) quantum 0/4
+CPU2: P15(2) quantum 0/4
+Finalizados (6): P4 P2 P6 P5 P9 P13 
+------------------------------------------------------------
+Relógio: t = 28
+Fila de admissão (4): P17(4) P18(10) P19(10) P20(8) 
+Fila de prontos  (8/10): P3(10) P1(2) P8(11) P10(3) P11(8) P7(2) P14(10) P16(9) 
+CPU1: P12(1) quantum 1/4
+CPU2: P15(1) quantum 1/4
+Finalizados (6): P4 P2 P6 P5 P9 P13 
+   >> CPU1 finalizou P12
+   >> CPU2 finalizou P15
+------------------------------------------------------------
+Relógio: t = 29
+Fila de admissão (3): P19(10) P20(8) P21(5) 
+Fila de prontos  (8/10): P3(10) P8(11) P10(3) P11(8) P14(10) P16(9) P17(4) P18(10) 
+CPU1: P7(2) quantum 0/4
+CPU2: P1(2) quantum 0/4
+Finalizados (8): P4 P2 P6 P5 P9 P13 P12 P15 
+------------------------------------------------------------
+Relógio: t = 30
+Fila de admissão (4): P19(10) P20(8) P21(5) P22(11) 
+Fila de prontos  (8/10): P3(10) P8(11) P10(3) P11(8) P14(10) P16(9) P17(4) P18(10) 
+CPU1: P7(1) quantum 1/4
+CPU2: P1(1) quantum 1/4
+Finalizados (8): P4 P2 P6 P5 P9 P13 P12 P15 
+   >> CPU1 finalizou P7
+   >> CPU2 finalizou P1
+------------------------------------------------------------
+Relógio: t = 31
+Fila de admissão (3): P21(5) P22(11) P23(2) 
+Fila de prontos  (8/10): P3(10) P8(11) P10(3) P11(8) P14(10) P16(9) P18(10) P20(8) 
+CPU1: P19(10) quantum 0/4
+CPU2: P17(4) quantum 0/4
+Finalizados (10): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 
+------------------------------------------------------------
+Relógio: t = 32
+Fila de admissão (3): P21(5) P22(11) P23(2) 
+Fila de prontos  (8/10): P3(10) P8(11) P10(3) P11(8) P14(10) P16(9) P18(10) P20(8) 
+CPU1: P19(9) quantum 1/4
+CPU2: P17(3) quantum 1/4
+Finalizados (10): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 
+------------------------------------------------------------
+Relógio: t = 33
+Fila de admissão (4): P21(5) P22(11) P23(2) P24(8) 
+Fila de prontos  (8/10): P3(10) P8(11) P10(3) P11(8) P14(10) P16(9) P18(10) P20(8) 
+CPU1: P19(8) quantum 2/4
+CPU2: P17(2) quantum 2/4
+Finalizados (10): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 
+------------------------------------------------------------
+Relógio: t = 34
+Fila de admissão (5): P21(5) P22(11) P23(2) P24(8) P25(9) 
+Fila de prontos  (8/10): P3(10) P8(11) P10(3) P11(8) P14(10) P16(9) P18(10) P20(8) 
+CPU1: P19(7) quantum 3/4
+CPU2: P17(1) quantum 3/4
+Finalizados (10): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 
+   >> Quantum esgotado: P19 voltou para a fila de prontos
+   >> CPU2 finalizou P17
+------------------------------------------------------------
+Relógio: t = 35
+Fila de admissão (4): P22(11) P23(2) P24(8) P25(9) 
+Fila de prontos  (8/10): P3(10) P8(11) P10(3) P14(10) P16(9) P18(10) P20(8) P21(5) 
+CPU1: P19(6) quantum 0/4
+CPU2: P11(8) quantum 0/4
+Finalizados (11): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 
+------------------------------------------------------------
+Relógio: t = 36
+Fila de admissão (5): P22(11) P23(2) P24(8) P25(9) P26(10) 
+Fila de prontos  (8/10): P3(10) P8(11) P10(3) P14(10) P16(9) P18(10) P20(8) P21(5) 
+CPU1: P19(5) quantum 1/4
+CPU2: P11(7) quantum 1/4
+Finalizados (11): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 
+------------------------------------------------------------
+Relógio: t = 37
+Fila de admissão (6): P22(11) P23(2) P24(8) P25(9) P26(10) P27(4) 
+Fila de prontos  (8/10): P3(10) P8(11) P10(3) P14(10) P16(9) P18(10) P20(8) P21(5) 
+CPU1: P19(4) quantum 2/4
+CPU2: P11(6) quantum 2/4
+Finalizados (11): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 
+------------------------------------------------------------
+Relógio: t = 38
+Fila de admissão (7): P22(11) P23(2) P24(8) P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P3(10) P8(11) P10(3) P14(10) P16(9) P18(10) P20(8) P21(5) 
+CPU1: P19(3) quantum 3/4
+CPU2: P11(5) quantum 3/4
+Finalizados (11): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 
+   >> Quantum esgotado: P19 voltou para a fila de prontos
+   >> Quantum esgotado: P11 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 39
+Fila de admissão (7): P22(11) P23(2) P24(8) P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P3(10) P8(11) P14(10) P16(9) P18(10) P20(8) P21(5) P11(4) 
+CPU1: P19(2) quantum 0/4
+CPU2: P10(3) quantum 0/4
+Finalizados (11): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 
+------------------------------------------------------------
+Relógio: t = 40
+Fila de admissão (7): P22(11) P23(2) P24(8) P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P3(10) P8(11) P14(10) P16(9) P18(10) P20(8) P21(5) P11(4) 
+CPU1: P19(1) quantum 1/4
+CPU2: P10(2) quantum 1/4
+Finalizados (11): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 
+   >> CPU1 finalizou P19
+------------------------------------------------------------
+Relógio: t = 41
+Fila de admissão (6): P23(2) P24(8) P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P3(10) P8(11) P14(10) P16(9) P18(10) P20(8) P21(5) P11(4) 
+CPU1: P22(11) quantum 0/4
+CPU2: P10(1) quantum 2/4
+Finalizados (12): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 
+   >> CPU2 finalizou P10
+------------------------------------------------------------
+Relógio: t = 42
+Fila de admissão (5): P24(8) P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P8(11) P14(10) P16(9) P18(10) P20(8) P21(5) P11(4) P23(2) 
+CPU1: P22(10) quantum 1/4
+CPU2: P3(10) quantum 0/4
+Finalizados (13): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 
+------------------------------------------------------------
+Relógio: t = 43
+Fila de admissão (5): P24(8) P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P8(11) P14(10) P16(9) P18(10) P20(8) P21(5) P11(4) P23(2) 
+CPU1: P22(9) quantum 2/4
+CPU2: P3(9) quantum 1/4
+Finalizados (13): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 
+------------------------------------------------------------
+Relógio: t = 44
+Fila de admissão (5): P24(8) P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P8(11) P14(10) P16(9) P18(10) P20(8) P21(5) P11(4) P23(2) 
+CPU1: P22(8) quantum 3/4
+CPU2: P3(8) quantum 2/4
+Finalizados (13): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 
+   >> Quantum esgotado: P22 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 45
+Fila de admissão (5): P24(8) P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P8(11) P14(10) P16(9) P18(10) P20(8) P21(5) P11(4) P23(2) 
+CPU1: P22(7) quantum 0/4
+CPU2: P3(7) quantum 3/4
+Finalizados (13): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 
+   >> Quantum esgotado: P3 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 46
+Fila de admissão (5): P24(8) P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P8(11) P14(10) P16(9) P18(10) P20(8) P11(4) P23(2) P3(6) 
+CPU1: P22(6) quantum 1/4
+CPU2: P21(5) quantum 0/4
+Finalizados (13): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 
+------------------------------------------------------------
+Relógio: t = 47
+Fila de admissão (5): P24(8) P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P8(11) P14(10) P16(9) P18(10) P20(8) P11(4) P23(2) P3(6) 
+CPU1: P22(5) quantum 2/4
+CPU2: P21(4) quantum 1/4
+Finalizados (13): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 
+------------------------------------------------------------
+Relógio: t = 48
+Fila de admissão (5): P24(8) P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P8(11) P14(10) P16(9) P18(10) P20(8) P11(4) P23(2) P3(6) 
+CPU1: P22(4) quantum 3/4
+CPU2: P21(3) quantum 2/4
+Finalizados (13): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 
+   >> Quantum esgotado: P22 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 49
+Fila de admissão (5): P24(8) P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P8(11) P14(10) P16(9) P18(10) P20(8) P11(4) P23(2) P3(6) 
+CPU1: P22(3) quantum 0/4
+CPU2: P21(2) quantum 3/4
+Finalizados (13): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 
+   >> Quantum esgotado: P21 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 50
+Fila de admissão (5): P24(8) P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P8(11) P16(9) P18(10) P20(8) P11(4) P23(2) P3(6) P21(1) 
+CPU1: P22(2) quantum 1/4
+CPU2: P14(10) quantum 0/4
+Finalizados (13): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 
+------------------------------------------------------------
+Relógio: t = 51
+Fila de admissão (5): P24(8) P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P8(11) P16(9) P18(10) P20(8) P11(4) P23(2) P3(6) P21(1) 
+CPU1: P22(1) quantum 2/4
+CPU2: P14(9) quantum 1/4
+Finalizados (13): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 
+   >> CPU1 finalizou P22
+------------------------------------------------------------
+Relógio: t = 52
+Fila de admissão (4): P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P16(9) P18(10) P20(8) P11(4) P23(2) P3(6) P21(1) P24(8) 
+CPU1: P8(11) quantum 0/4
+CPU2: P14(8) quantum 2/4
+Finalizados (14): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 
+------------------------------------------------------------
+Relógio: t = 53
+Fila de admissão (4): P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P16(9) P18(10) P20(8) P11(4) P23(2) P3(6) P21(1) P24(8) 
+CPU1: P8(10) quantum 1/4
+CPU2: P14(7) quantum 3/4
+Finalizados (14): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 
+   >> Quantum esgotado: P14 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 54
+Fila de admissão (4): P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P18(10) P20(8) P11(4) P23(2) P3(6) P21(1) P24(8) P14(6) 
+CPU1: P8(9) quantum 2/4
+CPU2: P16(9) quantum 0/4
+Finalizados (14): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 
+------------------------------------------------------------
+Relógio: t = 55
+Fila de admissão (4): P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P18(10) P20(8) P11(4) P23(2) P3(6) P21(1) P24(8) P14(6) 
+CPU1: P8(8) quantum 3/4
+CPU2: P16(8) quantum 1/4
+Finalizados (14): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 
+   >> Quantum esgotado: P8 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 56
+Fila de admissão (4): P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P18(10) P20(8) P23(2) P3(6) P21(1) P24(8) P14(6) P8(7) 
+CPU1: P11(4) quantum 0/4
+CPU2: P16(7) quantum 2/4
+Finalizados (14): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 
+------------------------------------------------------------
+Relógio: t = 57
+Fila de admissão (4): P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P18(10) P20(8) P23(2) P3(6) P21(1) P24(8) P14(6) P8(7) 
+CPU1: P11(3) quantum 1/4
+CPU2: P16(6) quantum 3/4
+Finalizados (14): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 
+   >> Quantum esgotado: P16 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 58
+Fila de admissão (4): P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P18(10) P20(8) P23(2) P3(6) P21(1) P14(6) P8(7) P16(5) 
+CPU1: P11(2) quantum 2/4
+CPU2: P24(8) quantum 0/4
+Finalizados (14): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 
+------------------------------------------------------------
+Relógio: t = 59
+Fila de admissão (4): P25(9) P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P18(10) P20(8) P23(2) P3(6) P21(1) P14(6) P8(7) P16(5) 
+CPU1: P11(1) quantum 3/4
+CPU2: P24(7) quantum 1/4
+Finalizados (14): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 
+   >> CPU1 finalizou P11
+------------------------------------------------------------
+Relógio: t = 60
+Fila de admissão (3): P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P20(8) P23(2) P3(6) P21(1) P14(6) P8(7) P16(5) P25(9) 
+CPU1: P18(10) quantum 0/4
+CPU2: P24(6) quantum 2/4
+Finalizados (15): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 
+------------------------------------------------------------
+Relógio: t = 61
+Fila de admissão (3): P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P20(8) P23(2) P3(6) P21(1) P14(6) P8(7) P16(5) P25(9) 
+CPU1: P18(9) quantum 1/4
+CPU2: P24(5) quantum 3/4
+Finalizados (15): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 
+   >> Quantum esgotado: P24 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 62
+Fila de admissão (3): P26(10) P27(4) P28(8) 
+Fila de prontos  (8/10): P20(8) P23(2) P3(6) P14(6) P8(7) P16(5) P25(9) P24(4) 
+CPU1: P18(8) quantum 2/4
+CPU2: P21(1) quantum 0/4
+Finalizados (15): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 
+   >> CPU2 finalizou P21
+------------------------------------------------------------
+Relógio: t = 63
+Fila de admissão (2): P27(4) P28(8) 
+Fila de prontos  (8/10): P20(8) P23(2) P3(6) P14(6) P8(7) P16(5) P25(9) P26(10) 
+CPU1: P18(7) quantum 3/4
+CPU2: P24(4) quantum 0/4
+Finalizados (16): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 
+   >> Quantum esgotado: P18 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 64
+Fila de admissão (2): P27(4) P28(8) 
+Fila de prontos  (8/10): P23(2) P3(6) P14(6) P8(7) P16(5) P25(9) P26(10) P18(6) 
+CPU1: P20(8) quantum 0/4
+CPU2: P24(3) quantum 1/4
+Finalizados (16): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 
+------------------------------------------------------------
+Relógio: t = 65
+Fila de admissão (2): P27(4) P28(8) 
+Fila de prontos  (8/10): P23(2) P3(6) P14(6) P8(7) P16(5) P25(9) P26(10) P18(6) 
+CPU1: P20(7) quantum 1/4
+CPU2: P24(2) quantum 2/4
+Finalizados (16): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 
+------------------------------------------------------------
+Relógio: t = 66
+Fila de admissão (2): P27(4) P28(8) 
+Fila de prontos  (8/10): P23(2) P3(6) P14(6) P8(7) P16(5) P25(9) P26(10) P18(6) 
+CPU1: P20(6) quantum 2/4
+CPU2: P24(1) quantum 3/4
+Finalizados (16): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 
+   >> CPU2 finalizou P24
+------------------------------------------------------------
+Relógio: t = 67
+Fila de admissão (1): P28(8) 
+Fila de prontos  (8/10): P23(2) P3(6) P14(6) P8(7) P16(5) P25(9) P26(10) P18(6) 
+CPU1: P20(5) quantum 3/4
+CPU2: P27(4) quantum 0/4
+Finalizados (17): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 
+   >> Quantum esgotado: P20 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 68
+Fila de admissão (1): P28(8) 
+Fila de prontos  (8/10): P23(2) P3(6) P14(6) P8(7) P16(5) P25(9) P18(6) P20(4) 
+CPU1: P26(10) quantum 0/4
+CPU2: P27(3) quantum 1/4
+Finalizados (17): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 
+------------------------------------------------------------
+Relógio: t = 69
+Fila de admissão (1): P28(8) 
+Fila de prontos  (8/10): P23(2) P3(6) P14(6) P8(7) P16(5) P25(9) P18(6) P20(4) 
+CPU1: P26(9) quantum 1/4
+CPU2: P27(2) quantum 2/4
+Finalizados (17): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 
+------------------------------------------------------------
+Relógio: t = 70
+Fila de admissão (1): P28(8) 
+Fila de prontos  (8/10): P23(2) P3(6) P14(6) P8(7) P16(5) P25(9) P18(6) P20(4) 
+CPU1: P26(8) quantum 2/4
+CPU2: P27(1) quantum 3/4
+Finalizados (17): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 
+   >> CPU2 finalizou P27
+------------------------------------------------------------
+Relógio: t = 71
+Fila de admissão (0): (vazia)
+Fila de prontos  (8/10): P23(2) P3(6) P14(6) P8(7) P16(5) P25(9) P18(6) P20(4) 
+CPU1: P26(7) quantum 3/4
+CPU2: P28(8) quantum 0/4
+Finalizados (18): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 
+   >> Quantum esgotado: P26 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 72
+Fila de admissão (0): (vazia)
+Fila de prontos  (8/10): P3(6) P14(6) P8(7) P16(5) P25(9) P18(6) P20(4) P26(6) 
+CPU1: P23(2) quantum 0/4
+CPU2: P28(7) quantum 1/4
+Finalizados (18): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 
+------------------------------------------------------------
+Relógio: t = 73
+Fila de admissão (0): (vazia)
+Fila de prontos  (8/10): P3(6) P14(6) P8(7) P16(5) P25(9) P18(6) P20(4) P26(6) 
+CPU1: P23(1) quantum 1/4
+CPU2: P28(6) quantum 2/4
+Finalizados (18): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 
+   >> CPU1 finalizou P23
+------------------------------------------------------------
+Relógio: t = 74
+Fila de admissão (0): (vazia)
+Fila de prontos  (7/10): P3(6) P8(7) P16(5) P25(9) P18(6) P20(4) P26(6) 
+CPU1: P14(6) quantum 0/4
+CPU2: P28(5) quantum 3/4
+Finalizados (19): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 
+   >> Quantum esgotado: P28 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 75
+Fila de admissão (0): (vazia)
+Fila de prontos  (7/10): P3(6) P8(7) P16(5) P25(9) P18(6) P20(4) P26(6) 
+CPU1: P14(5) quantum 1/4
+CPU2: P28(4) quantum 0/4
+Finalizados (19): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 
+------------------------------------------------------------
+Relógio: t = 76
+Fila de admissão (0): (vazia)
+Fila de prontos  (7/10): P3(6) P8(7) P16(5) P25(9) P18(6) P20(4) P26(6) 
+CPU1: P14(4) quantum 2/4
+CPU2: P28(3) quantum 1/4
+Finalizados (19): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 
+------------------------------------------------------------
+Relógio: t = 77
+Fila de admissão (0): (vazia)
+Fila de prontos  (7/10): P3(6) P8(7) P16(5) P25(9) P18(6) P20(4) P26(6) 
+CPU1: P14(3) quantum 3/4
+CPU2: P28(2) quantum 2/4
+Finalizados (19): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 
+   >> Quantum esgotado: P14 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 78
+Fila de admissão (0): (vazia)
+Fila de prontos  (7/10): P3(6) P8(7) P25(9) P18(6) P20(4) P26(6) P14(2) 
+CPU1: P16(5) quantum 0/4
+CPU2: P28(1) quantum 3/4
+Finalizados (19): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 
+   >> CPU2 finalizou P28
+------------------------------------------------------------
+Relógio: t = 79
+Fila de admissão (0): (vazia)
+Fila de prontos  (6/10): P8(7) P25(9) P18(6) P20(4) P26(6) P14(2) 
+CPU1: P16(4) quantum 1/4
+CPU2: P3(6) quantum 0/4
+Finalizados (20): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 
+------------------------------------------------------------
+Relógio: t = 80
+Fila de admissão (0): (vazia)
+Fila de prontos  (6/10): P8(7) P25(9) P18(6) P20(4) P26(6) P14(2) 
+CPU1: P16(3) quantum 2/4
+CPU2: P3(5) quantum 1/4
+Finalizados (20): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 
+------------------------------------------------------------
+Relógio: t = 81
+Fila de admissão (0): (vazia)
+Fila de prontos  (6/10): P8(7) P25(9) P18(6) P20(4) P26(6) P14(2) 
+CPU1: P16(2) quantum 3/4
+CPU2: P3(4) quantum 2/4
+Finalizados (20): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 
+   >> Quantum esgotado: P16 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 82
+Fila de admissão (0): (vazia)
+Fila de prontos  (6/10): P8(7) P25(9) P18(6) P20(4) P14(2) P16(1) 
+CPU1: P26(6) quantum 0/4
+CPU2: P3(3) quantum 3/4
+Finalizados (20): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 
+   >> Quantum esgotado: P3 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 83
+Fila de admissão (0): (vazia)
+Fila de prontos  (6/10): P8(7) P25(9) P20(4) P14(2) P16(1) P3(2) 
+CPU1: P26(5) quantum 1/4
+CPU2: P18(6) quantum 0/4
+Finalizados (20): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 
+------------------------------------------------------------
+Relógio: t = 84
+Fila de admissão (0): (vazia)
+Fila de prontos  (6/10): P8(7) P25(9) P20(4) P14(2) P16(1) P3(2) 
+CPU1: P26(4) quantum 2/4
+CPU2: P18(5) quantum 1/4
+Finalizados (20): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 
+------------------------------------------------------------
+Relógio: t = 85
+Fila de admissão (0): (vazia)
+Fila de prontos  (6/10): P8(7) P25(9) P20(4) P14(2) P16(1) P3(2) 
+CPU1: P26(3) quantum 3/4
+CPU2: P18(4) quantum 2/4
+Finalizados (20): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 
+   >> Quantum esgotado: P26 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 86
+Fila de admissão (0): (vazia)
+Fila de prontos  (6/10): P8(7) P25(9) P20(4) P14(2) P16(1) P3(2) 
+CPU1: P26(2) quantum 0/4
+CPU2: P18(3) quantum 3/4
+Finalizados (20): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 
+   >> Quantum esgotado: P18 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 87
+Fila de admissão (0): (vazia)
+Fila de prontos  (6/10): P25(9) P20(4) P14(2) P16(1) P3(2) P18(2) 
+CPU1: P26(1) quantum 1/4
+CPU2: P8(7) quantum 0/4
+Finalizados (20): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 
+   >> CPU1 finalizou P26
+------------------------------------------------------------
+Relógio: t = 88
+Fila de admissão (0): (vazia)
+Fila de prontos  (5/10): P25(9) P20(4) P16(1) P3(2) P18(2) 
+CPU1: P14(2) quantum 0/4
+CPU2: P8(6) quantum 1/4
+Finalizados (21): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 P26 
+------------------------------------------------------------
+Relógio: t = 89
+Fila de admissão (0): (vazia)
+Fila de prontos  (5/10): P25(9) P20(4) P16(1) P3(2) P18(2) 
+CPU1: P14(1) quantum 1/4
+CPU2: P8(5) quantum 2/4
+Finalizados (21): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 P26 
+   >> CPU1 finalizou P14
+------------------------------------------------------------
+Relógio: t = 90
+Fila de admissão (0): (vazia)
+Fila de prontos  (4/10): P20(4) P16(1) P3(2) P18(2) 
+CPU1: P25(9) quantum 0/4
+CPU2: P8(4) quantum 3/4
+Finalizados (22): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 P26 P14 
+   >> Quantum esgotado: P8 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 91
+Fila de admissão (0): (vazia)
+Fila de prontos  (4/10): P16(1) P3(2) P18(2) P8(3) 
+CPU1: P25(8) quantum 1/4
+CPU2: P20(4) quantum 0/4
+Finalizados (22): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 P26 P14 
+------------------------------------------------------------
+Relógio: t = 92
+Fila de admissão (0): (vazia)
+Fila de prontos  (4/10): P16(1) P3(2) P18(2) P8(3) 
+CPU1: P25(7) quantum 2/4
+CPU2: P20(3) quantum 1/4
+Finalizados (22): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 P26 P14 
+------------------------------------------------------------
+Relógio: t = 93
+Fila de admissão (0): (vazia)
+Fila de prontos  (4/10): P16(1) P3(2) P18(2) P8(3) 
+CPU1: P25(6) quantum 3/4
+CPU2: P20(2) quantum 2/4
+Finalizados (22): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 P26 P14 
+   >> Quantum esgotado: P25 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 94
+Fila de admissão (0): (vazia)
+Fila de prontos  (4/10): P3(2) P18(2) P8(3) P25(5) 
+CPU1: P16(1) quantum 0/4
+CPU2: P20(1) quantum 3/4
+Finalizados (22): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 P26 P14 
+   >> CPU1 finalizou P16
+   >> CPU2 finalizou P20
+------------------------------------------------------------
+Relógio: t = 95
+Fila de admissão (0): (vazia)
+Fila de prontos  (2/10): P8(3) P25(5) 
+CPU1: P3(2) quantum 0/4
+CPU2: P18(2) quantum 0/4
+Finalizados (24): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 P26 P14 P16 P20 
+------------------------------------------------------------
+Relógio: t = 96
+Fila de admissão (0): (vazia)
+Fila de prontos  (2/10): P8(3) P25(5) 
+CPU1: P3(1) quantum 1/4
+CPU2: P18(1) quantum 1/4
+Finalizados (24): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 P26 P14 P16 P20 
+   >> CPU1 finalizou P3
+   >> CPU2 finalizou P18
+------------------------------------------------------------
+Relógio: t = 97
+Fila de admissão (0): (vazia)
+Fila de prontos  (0/10): (vazia)
+CPU1: P8(3) quantum 0/4
+CPU2: P25(5) quantum 0/4
+Finalizados (26): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 P26 P14 P16 P20 P3 P18 
+------------------------------------------------------------
+Relógio: t = 98
+Fila de admissão (0): (vazia)
+Fila de prontos  (0/10): (vazia)
+CPU1: P8(2) quantum 1/4
+CPU2: P25(4) quantum 1/4
+Finalizados (26): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 P26 P14 P16 P20 P3 P18 
+------------------------------------------------------------
+Relógio: t = 99
+Fila de admissão (0): (vazia)
+Fila de prontos  (0/10): (vazia)
+CPU1: P8(1) quantum 2/4
+CPU2: P25(3) quantum 2/4
+Finalizados (26): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 P26 P14 P16 P20 P3 P18 
+   >> CPU1 finalizou P8
+------------------------------------------------------------
+Relógio: t = 100
+Fila de admissão (0): (vazia)
+Fila de prontos  (0/10): (vazia)
+CPU1: livre
+CPU2: P25(2) quantum 3/4
+Finalizados (27): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 P26 P14 P16 P20 P3 P18 P8 
+   >> Quantum esgotado: P25 voltou para a fila de prontos
+------------------------------------------------------------
+Relógio: t = 101
+Fila de admissão (0): (vazia)
+Fila de prontos  (0/10): (vazia)
+CPU1: P25(1) quantum 0/4
+CPU2: livre
+Finalizados (27): P4 P2 P6 P5 P9 P13 P12 P15 P7 P1 P17 P19 P10 P22 P11 P21 P24 P27 P23 P28 P26 P14 P16 P20 P3 P18 P8 
+   >> CPU1 finalizou P25
+
+===== LINHA DO TEMPO DAS CPUs =====
+t     0    1    2    3    4    5    6    7    8    9    10   11   12   13   14   15   16   17   18   19   
+CPU1  P1   P1   P1   P1   P4   P4   P5   P5   P5   P5   P5   P5   P5   P5   P5   P7   P7   P7   P7   P13  
+CPU2  --   P2   P2   P2   P2   P2   P2   P6   P6   P6   P6   P6   P9   P9   P9   P9   P9   P9   P9   P12  
+
+t     20   21   22   23   24   25   26   27   28   29   30   31   32   33   34   35   36   37   38   39   
+CPU1  P13  P13  P13  P12  P12  P12  P12  P12  P12  P7   P7   P19  P19  P19  P19  P19  P19  P19  P19  P19  
+CPU2  P12  P12  P12  P15  P15  P15  P15  P15  P15  P1   P1   P17  P17  P17  P17  P11  P11  P11  P11  P10  
+
+t     40   41   42   43   44   45   46   47   48   49   50   51   52   53   54   55   56   57   58   59   
+CPU1  P19  P22  P22  P22  P22  P22  P22  P22  P22  P22  P22  P22  P8   P8   P8   P8   P11  P11  P11  P11  
+CPU2  P10  P10  P3   P3   P3   P3   P21  P21  P21  P21  P14  P14  P14  P14  P16  P16  P16  P16  P24  P24  
+
+t     60   61   62   63   64   65   66   67   68   69   70   71   72   73   74   75   76   77   78   79   
+CPU1  P18  P18  P18  P18  P20  P20  P20  P20  P26  P26  P26  P26  P23  P23  P14  P14  P14  P14  P16  P16  
+CPU2  P24  P24  P21  P24  P24  P24  P24  P27  P27  P27  P27  P28  P28  P28  P28  P28  P28  P28  P28  P3   
+
+t     80   81   82   83   84   85   86   87   88   89   90   91   92   93   94   95   96   97   98   99   
+CPU1  P16  P16  P26  P26  P26  P26  P26  P26  P14  P14  P25  P25  P25  P25  P16  P3   P3   P8   P8   P8   
+CPU2  P3   P3   P3   P18  P18  P18  P18  P8   P8   P8   P8   P20  P20  P20  P20  P18  P18  P25  P25  P25  
+
+t     100  101  
+CPU1  --   P25  
+CPU2  P25  --   
+
+
+===== PROCESSOS FINALIZADOS =====
+Proc | prior | chegada | exec | início | fim | espera | conclusão
+P4 | 1 | 4 | 2 | 4 | 6 | 0 | 2
+P2 | 1 | 1 | 6 | 1 | 7 | 0 | 6
+P6 | 1 | 7 | 5 | 7 | 12 | 0 | 5
+P5 | 2 | 6 | 9 | 6 | 15 | 0 | 9
+P9 | 1 | 11 | 7 | 12 | 19 | 1 | 8
+P13 | 1 | 18 | 4 | 19 | 23 | 1 | 5
+P12 | 1 | 16 | 10 | 19 | 29 | 3 | 13
+P15 | 1 | 22 | 6 | 23 | 29 | 1 | 7
+P7 | 2 | 8 | 6 | 15 | 31 | 17 | 23
+P1 | 4 | 0 | 6 | 0 | 31 | 25 | 31
+P17 | 2 | 24 | 4 | 31 | 35 | 7 | 11
+P19 | 1 | 27 | 10 | 31 | 41 | 4 | 14
+P10 | 4 | 13 | 3 | 39 | 42 | 26 | 29
+P22 | 1 | 30 | 11 | 41 | 52 | 11 | 22
+P11 | 3 | 15 | 8 | 35 | 60 | 37 | 45
+P21 | 3 | 29 | 5 | 46 | 63 | 29 | 34
+P24 | 2 | 33 | 8 | 58 | 67 | 26 | 34
+P27 | 1 | 37 | 4 | 67 | 71 | 30 | 34
+P23 | 5 | 31 | 2 | 72 | 74 | 41 | 43
+P28 | 1 | 38 | 8 | 71 | 79 | 33 | 41
+P26 | 2 | 36 | 10 | 68 | 88 | 42 | 52
+P14 | 4 | 20 | 10 | 50 | 90 | 60 | 70
+P16 | 4 | 23 | 9 | 54 | 95 | 63 | 72
+P20 | 5 | 28 | 8 | 64 | 95 | 59 | 67
+P3 | 5 | 3 | 10 | 42 | 97 | 84 | 94
+P18 | 4 | 26 | 10 | 60 | 97 | 61 | 71
+P8 | 5 | 9 | 11 | 52 | 100 | 80 | 91
+P25 | 5 | 34 | 9 | 90 | 102 | 59 | 68
+
+===== INDICADORES =====
+Processos gerados: 28
+Processos admitidos: 28
+Processos finalizados: 28
+Aguardando admissão quando a geração acabou: 7
+Maior tamanho da fila de admissão: 7
+Tempo médio de espera: 28.57
+Tempo médio de conclusão: 35.75
+Utilização CPU1: 99.0%
+Utilização CPU2: 98.0%
+Tempo total da simulação: 102
+Tempo para terminar depois que a geração acabou: 62
+
+################ EXPERIMENTOS (parâmetros do professor) ################
+duração=1000  execução=2-12  prioridade=1-5  semente=20261107  quantum=4  limite=10
+
+========== Cenário: light ==========
+
+===== INDICADORES =====
+Processos gerados: 145
+Processos admitidos: 145
+Processos finalizados: 145
+Aguardando admissão quando a geração acabou: 0
+Maior tamanho da fila de admissão: 0
+Tempo médio de espera: 0.01
+Tempo médio de conclusão: 7.24
+Utilização CPU1: 74.6%
+Utilização CPU2: 30.1%
+Tempo total da simulação: 1001
+Tempo para terminar depois que a geração acabou: 1
+
+========== Cenário: moderate ==========
+
+===== INDICADORES =====
+Processos gerados: 335
+Processos admitidos: 335
+Processos finalizados: 335
+Aguardando admissão quando a geração acabou: 39
+Maior tamanho da fila de admissão: 39
+Tempo médio de espera: 92.37
+Tempo médio de conclusão: 99.28
+Utilização CPU1: 99.9%
+Utilização CPU2: 99.7%
+Tempo total da simulação: 1160
+Tempo para terminar depois que a geração acabou: 160
+
+========== Cenário: heavy ==========
+
+===== INDICADORES =====
+Processos gerados: 670
+Processos admitidos: 670
+Processos finalizados: 670
+Aguardando admissão quando a geração acabou: 373
+Maior tamanho da fila de admissão: 373
+Tempo médio de espera: 680.04
+Tempo médio de conclusão: 687.03
+Utilização CPU1: 100.0%
+Utilização CPU2: 99.9%
+Tempo total da simulação: 2346
+Tempo para terminar depois que a geração acabou: 1346
+
+========== Cenário: burst ==========
+
+===== INDICADORES =====
+Processos gerados: 387
+Processos admitidos: 387
+Processos finalizados: 387
+Aguardando admissão quando a geração acabou: 90
+Maior tamanho da fila de admissão: 92
+Tempo médio de espera: 180.18
+Tempo médio de conclusão: 187.12
+Utilização CPU1: 100.0%
+Utilização CPU2: 99.8%
+Tempo total da simulação: 1344
+Tempo para terminar depois que a geração acabou: 344
+
+################ COMPARAÇÃO ################
+Perfil   | Gerados | Admitidos | Finalizados | Aguardando | Espera   | Conclusão | CPU1    | CPU2    | Após geração
+light    |     145 |       145 |         145 |          0 |     0.01 |      7.24 |   74.6% |   30.1% |          1
+moderate |     335 |       335 |         335 |         39 |    92.37 |     99.28 |   99.9% |   99.7% |        160
+heavy    |     670 |       670 |         670 |        373 |   680.04 |    687.03 |  100.0% |   99.9% |       1346
+burst    |     387 |       387 |         387 |         90 |   180.18 |    187.12 |  100.0% |   99.8% |        344
