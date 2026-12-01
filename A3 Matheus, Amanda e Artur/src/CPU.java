@@ -1,4 +1,3 @@
-
 public class CPU {
 private int id;
 	private Process atual;
@@ -48,6 +47,8 @@ private int id;
 	public int getTempoOcupado() {
 		return tempoOcupado;
 	}
+}
+
 
 
 
