@@ -15,7 +15,6 @@ import java.util.ArrayList;
  */
 public class Escalonador {
 
-	// Mude aqui para testar outros valores
 	public static final int INTERVALO_ENVELHECIMENTO = 10;
 
 	public Process escolherProximo(FilaProcessos fila) {
