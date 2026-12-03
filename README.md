@@ -156,13 +156,3 @@ o sistema levou, depois de t = 1000, para esvaziar tudo.
 - A fila de admissão é por ordem de chegada: um processo de prioridade 1 pode ficar esperando lá fora
   atrás de processos menos importantes.
 - Na carga baixa a CPU 1 trabalha mais que a CPU 2 (não afeta o tempo, só a distribuição).
-
-## O que mudar facilmente (para a apresentação)
-
-| Quero mudar... | Onde |
-|---|---|
-| Limite de processos admitidos | `Main.LIMITE_ADMITIDOS` |
-| Quantum | `Main.QUANTUM` |
-| Velocidade do envelhecimento | `Escalonador.INTERVALO_ENVELHECIMENTO` |
-| Ordem dos critérios (ex.: tempo antes de prioridade) | `Escalonador.passaNaFrente` |
-| Perfil / semente / duração | constantes no topo do `Main` |
