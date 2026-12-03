@@ -4,22 +4,8 @@
 **Disciplina:** Sistemas Computacionais e Segurança
 
 Simulador em Java de um sistema operacional com **2 núcleos (CPU 1 e CPU 2)** que recebe
-processos do gerador do professor ([palma1607/java-simulador-processo](https://github.com/palma1607/java-simulador-processo)),
-controla uma fila de admissão com limite e escala os processos com uma estratégia própria.
+processos do gerador do professor, controla uma fila de admissão com limite e escala os processos com uma estratégia própria.
 
-## Como rodar
-
-No Eclipse: abrir o projeto `A3 Matheus, Amanda e Artur` e executar `Main.java`.
-
-Pelo terminal:
-
-```bash
-cd "A3 Matheus, Amanda e Artur"
-javac -encoding UTF-8 -d bin src/*.java
-java -cp bin Main
-```
-
-A saída completa de uma execução está em [`A3 Matheus, Amanda e Artur/resultados/saida.txt`](A3%20Matheus,%20Amanda%20e%20Artur/resultados/saida.txt).
 
 ## Organização do código
 
