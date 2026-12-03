@@ -1,6 +1,7 @@
 # A3 – Simulador de Escalonamento Multicore
 
 **Equipe:** Matheus, Amanda e Artur
+
 **Disciplina:** Sistemas Computacionais e Segurança
 
 Simulador em Java de um sistema operacional com **2 núcleos (CPU 1 e CPU 2)** que recebe
